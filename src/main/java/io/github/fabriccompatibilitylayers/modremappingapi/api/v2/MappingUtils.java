@@ -75,12 +75,19 @@ public interface MappingUtils {
     }
 
     /**
-     *
      * @param desc original descriptor
      * @return remapped descriptor
      */
     static String mapDescriptor(String contextId, String desc) {
         return MappingsUtilsImpl.mapDescriptor(MappingsUtilsImpl.getMappingsRegistry(contextId), desc);
+    }
+
+    /**
+     * @param desc mapped descriptor
+     * @return original descriptor
+     */
+    static String unmapDescriptor(String contextId, String desc) {
+        return MappingsUtilsImpl.unmapDescriptor(MappingsUtilsImpl.getMappingsRegistry(contextId), desc);
     }
 
     interface ClassMember {

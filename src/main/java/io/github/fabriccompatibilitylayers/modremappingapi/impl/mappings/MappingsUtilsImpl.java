@@ -188,4 +188,11 @@ public class MappingsUtilsImpl {
 
         return registry.getFullMappings().mapDesc(desc, srcNamespace, targetNamespace);
     }
+
+    public static String unmapDescriptor(MappingsRegistry registry, String desc) {
+        var srcNamespace = registry.getFullMappings().getNamespaceId(registry.getTargetNamespace());
+        var targetNamespace = registry.getFullMappings().getNamespaceId(registry.getSourceNamespace());
+
+        return registry.getFullMappings().mapDesc(desc, srcNamespace, targetNamespace);
+    }
 }
