@@ -157,7 +157,8 @@ modrinth {
 	token = System.getenv("MODRINTH_TOKEN")
 	projectId = "mod-remapping-api"
 	changelog = """
-Allow libraries to be merged into the remapper context mc jar for improved results.
+Update mapping-io, tiny-remapper and class-tweaker.
+Allow unmapping method descriptors.
 """
 	uploadFile = shadeDowngradedApi
 
