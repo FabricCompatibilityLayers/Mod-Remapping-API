@@ -162,6 +162,9 @@ Allow unmapping method descriptors.
 """
 	uploadFile = shadeDowngradedApi
 
+	loaders.add("ornithe")
+	loaders.add("legacy-fabric")
+
 	dependencies {
 		embedded.version "spasm", project.spasm_version
 	}
